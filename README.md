@@ -1,16 +1,31 @@
-# Atharva Sheoran
+# Atrv-Shrn
 
-**AI Engineer** | AI agents, RAG pipelines, agentic workflows, LLM fine-tuning, n8n
+**AI Engineer** | Autonomous AI agents, agentic workflows, always-on ops agents, LLM fine-tuning, n8n
 **Stack:** LangChain · LangGraph · LlamaIndex · MCP · Qdrant · FastAPI · Docker
 
 What I build:
 
-- AI agents that take real actions, with guardrails in the tools rather than the prompt
-- RAG pipelines that cite their sources and abstain instead of guessing
-- Agentic workflows and always-on ops agents
-- Evals: golden sets, adversarial suites, tracing
+- Autonomous AI agents that make their own calls and take real actions, with guardrails in the tools rather than the prompt
+- Always-on, self-extending ops agents that run around the clock
+- Agentic workflows that pick up where no-code (n8n / Make) tops out
+- Client-facing agents that answer from real sources instead of making things up — with evals to prove it
 
-🟢 **Open to full-time, contract or part-time work.** Up to 40 hrs/week, async-first, daily overlap window covering EU afternoons and US-East mornings.
+🟢 **Available for contract and freelance work.** Async-first, daily overlap window covering EU afternoons and US-East mornings.
+
+---
+
+## Work with me
+
+Three things I get hired to do — the advanced end of what an automation stack can reach, white-label if you want it. Each one links to the project that proves I can do it.
+
+**Autonomous agents, not linear workflows.** When a build needs to remember context, make its own decisions, and adapt — past where an n8n or Make flow tops out — that's the work I pick up.
+↳ *Proof: [Cosmo](https://github.com/Atrv-Shrn/Cosmo-Openclaw) — ran unattended on EC2 with a 30-minute heartbeat, and repaired a production site end to end without being asked.*
+
+**Safe write access for agents.** Your agent needs to actually change things, and you can't bring yourself to let it. I move the safety out of the prompt, where it can be talked around, and into the tools, where it can't.
+↳ *Proof: [MendBot](https://github.com/Atrv-Shrn/MendBot) — commit access to real repos; edits only files already in the diff, under line caps, landed as one atomic commit, so a crashed run writes nothing.*
+
+**Agents that don't make things up.** For anything client-facing, the agent answers from real sources, cites them, and says "I don't know" instead of inventing — the difference between a demo and something you'd put in front of a client.
+↳ *Proof: [Obsidian-Librarian](https://github.com/Atrv-Shrn/Obsidian-Librarian) — 10/10 on its golden set at 0.97 faithfulness, and it refused a planted prompt injection.*
 
 ---
 
