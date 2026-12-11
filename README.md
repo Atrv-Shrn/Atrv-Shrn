@@ -10,8 +10,6 @@ What I build:
 - Agentic workflows that pick up where no-code (n8n / Make) tops out
 - Client-facing agents that answer from real sources instead of making things up — with evals to prove it
 
-🟢 **Available for contract and freelance work.** Async-first, daily overlap window covering EU afternoons and US-East mornings.
-
 ---
 
 ## Work with me
